@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# 数据库 (运行时生成)
+*.db
+
+# 缓存文件
+*.cache
+data/labels.cache
+
+# 训练输出 (可选：如果不需要上传训练结果)
+# runs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
